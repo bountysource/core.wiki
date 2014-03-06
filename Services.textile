@@ -5,7 +5,7 @@ Add services to `app/common/services/[serviceName].js`. For example, to add the 
 ```javascript
 'use strict'
 
-angular.module('app.services').filter('foo', ['$log', function($log) {
+angular.module('app.services').service('foo', ['$log', function($log) {
   this.bar = function() {
     $log.info('Hi!');
   };
