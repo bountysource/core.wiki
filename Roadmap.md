@@ -1,0 +1,22 @@
+## WIP Product Roadmap
+
+We're in the process of solidifying and moving our internal product roadmap to GitHub Issues / Wiki. This is a work-in-progress
+
+
+### Scheduled Milestones & Features:
+
+1. [Merge fundraisers in project Tracker view](https://github.com/bountysource/frontend/issues?milestone=3&state=open)
+1. [Contribute directly to teams](https://github.com/bountysource/frontend/issues?milestone=4&state=open)
+1. First Time User Experience revamp
+  1. Homepage & Sign up flow leads to action items
+    1. Show issues/bounties to solve
+    1.  Issues to Back
+    1.  Complete profile: link accounts, add more projects / languages / etc, install github committer tool, create teams from orgs.
+1. Coinbase / Balanced support
+  1. Bitcoin
+  1. Recurring team contributions
+
+
+### Milestones / Features we want, but are currently unscheduled:
+
+* [Support more issue trackers](https://github.com/bountysource/frontend/issues?milestone=1&state=open)
