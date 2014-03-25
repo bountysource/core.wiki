@@ -6,7 +6,10 @@ We're in the process of solidifying and moving our internal product roadmap to G
 ### Scheduled Milestones & Features:
 
 1. [Merge fundraisers in project Tracker view](https://github.com/bountysource/frontend/issues?milestone=3&state=open)
-1. [Contribute directly to teams](https://github.com/bountysource/frontend/issues?milestone=4&state=open)
+1. [More ways for teams to earn money](https://github.com/bountysource/frontend/issues?milestone=4&state=open)
+  1. Direct contributions to a team
+  1. Merch store on teams page
+  1. Claim bounties on behalf of a team
 1. First Time User Experience revamp
   1. Homepage & Sign up flow leads to action items
     1. Show issues/bounties to solve
