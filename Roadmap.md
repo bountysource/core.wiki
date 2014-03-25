@@ -12,6 +12,8 @@ We're in the process of solidifying and moving our internal product roadmap to G
     1. Show issues/bounties to solve
     1.  Issues to Back
     1.  Complete profile: link accounts, add more projects / languages / etc, install github committer tool, create teams from orgs.
+1. [Move trackers/id to teams/id/issues](https://github.com/bountysource/frontend/issues?milestone=5&state=open)
+  1. The goal is to organize all trackers by teams/owners
 1. Coinbase / Balanced support
   1. Bitcoin
   1. Recurring team contributions
