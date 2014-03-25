@@ -1,6 +1,6 @@
 ## WIP Product Roadmap
 
-We're in the process of solidifying and moving our internal product roadmap to GitHub Issues / Wiki. This is a work-in-progress
+We're in the process of solidifying and moving our internal product roadmap to GitHub Issues / Wiki. This is a work-in-progress.
 
 
 ### Scheduled Milestones & Features:
