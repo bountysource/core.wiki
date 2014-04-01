@@ -6,8 +6,16 @@ We're in the process of solidifying and moving our internal product roadmap to G
 ### Scheduled Milestones & Features:
 
 1. [Merge fundraisers in project Tracker view](https://github.com/bountysource/frontend/issues?milestone=3&state=open)
+  1. Fundraiser create requires team
+  1. Pledges go straight to team
+  1. Remove /fundraisers
+1. All Trackers have a Team owner
+  1. Create Teams from GitHub Orgs
+  1. If not GH, create a Team for the tracker
+  1. Ability to merge one team into another
+  1. Ability to claim a team
 1. [More ways for teams to earn money](https://github.com/bountysource/frontend/issues?milestone=4&state=open)
-  1. Direct contributions to a team
+  1. ~~Direct contributions to a team~~
   1. Merch store on teams page
   1. Claim bounties on behalf of a team
 1. First Time User Experience revamp
