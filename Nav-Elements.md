@@ -1,4 +1,4 @@
-Stop redefining nav tab logic everywhere! Use the 'NavElement' factory and 'navElement' directive to make your life easier.
+Stop redefining nav tab logic everywhere! Use the 'NavElement' factory and 'navElement' directive to make all of our lives easier.
 
 Markup:
 ```html
