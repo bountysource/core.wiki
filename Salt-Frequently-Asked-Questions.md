@@ -11,7 +11,7 @@ There is a minimum team contribution of only one dollar. There is a minimum char
 For example, if you contribute $1/month to a project you will be charged $5 the first month and given a $4 account credit. The second month will charge your account balance $1, leaving you with a $3 balance.
 
 #### Can funds earned through Salt be used on Bountysource.com?
-Yes, absolutely! Funds can be used to post bounties, donate to other projects and developers, or cash out as usual.
+Yes, absolutely! Funds can be used on Bountysource.com without any fees to post bounties or donate to other projects / developers.
 
 
 ## For Projects and Teams
