@@ -5,8 +5,8 @@ Salt is the sustained funding platform brought to you by Bountysource. Through S
 #### Why is it called Salt?
 We built Salt to help open-source developers earn their own salary from working on their projects. The word salary comes from the Latin word salarium, or "salt-money,” a Roman soldier's allowance for the purchase of salt.
 
-#### Is there a minimum contribution? A minimum charge?
-There is a minimum team contribution of only one dollar. There is a minimum charge of $5. If your contribution amount is less than $5, you will be charged $5 and the remaining portion will be applied as a credit to your account.
+#### Is there a minimum charge?
+There is a minimum team contribution of only one dollar. There is a minimum billing charge of $5. If your contribution amount is less than $5, you will be charged $5 and the remaining portion will be applied as a credit to your account.
 
 For example, if you contribute $1/month to a project you will be charged $5 the first month and given a $4 account credit. The second month will charge your account balance $1, leaving you with a $3 balance.
 
