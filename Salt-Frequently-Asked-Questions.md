@@ -7,6 +7,7 @@ We built Salt to help open-source developers earn their own salary from working 
 
 #### Is there a minimum contribution? A minimum charge?
 There is a minimum team contribution of only one dollar. There is a minimum charge of $5. If your contribution amount is less than $5, you will be charged $5 and the remaining portion will be applied as a credit to your account.
+
 For example, if you contribute $1/month to a project you will be charged $5 the first month and given a $4 account credit. The second month will charge your account balance $1, leaving you with a $3 balance.
 
 #### Can funds earned through Salt be used on Bountysource.com?
