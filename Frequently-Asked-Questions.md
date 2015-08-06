@@ -56,7 +56,7 @@ A bounty is a cash reward offered for development. In the case of Bountysource, 
 
 #### Who can post a bounty?
 
-Anybody with a Google Wallet, PayPal, Bitcoin, or funds in their Bountysource account (such as earning money from a previous bounty).
+Anybody with a PayPal, Bitcoin, or funds in their Bountysource account (such as earning money from a previous bounty).
 
 #### What can I put bounties on?
 
