@@ -16,7 +16,7 @@ Yes, absolutely! Funds can be used on Bountysource.com without any fees to post 
 
 ## For Projects and Teams
 #### Can my team join Salt?
-If your team is relevant to the open-source world, yes! To setup your team, go to the [Salt sign-up page](https://www.bountysource.com/teams/new?salt=true)
+If your team is relevant to the open-source world, yes! To setup your team, go to the [Salt sign-up page](https://www.bountysource.com/teams/new?salt=true).
 
 #### How much do you charge?
 Bountysource charges flat 10% on cash out. This makes it much easier for all involved to calculate fees, and very often ends up being cheaper than the alternative. Many services charge a flat fee (usually 4-9%) plus actual payment processing fees (3-5%). In our experience, at least 25% of all monthly contributions are $5 or less, which means fees can jump as high as 14% with those pricing models.
