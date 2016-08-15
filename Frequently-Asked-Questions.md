@@ -19,7 +19,7 @@ There are two main functions: Fundraisers and Bounties.
 _How Bounties work:_
 
   1. Users fund bounties on open issues or feature requests they want to see addressed.
-  2. Developers create solutions which close the issue and claim the bounty on Bountysource.
+  2. Developers create solutions which closes the issue and claim the bounty on Bountysource.
   3. Backers can accept or reject the claim.
   4. If accepted, Bountysource pays the bounty to the developer.
 
