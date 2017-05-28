@@ -60,7 +60,7 @@ Anybody with PayPal, Bitcoin, or funds in their Bountysource account (such as ea
 
 #### What can I put bounties on?
 
-You can create bounties on any open issue within any open-source project using an issue tracker we support. Currently, Bountysource supports GitHub, Bugzilla, Google Code, Jira, Trac, LaunchPad, and Pivotal issue trackers. If there's a tracker not listed here that you'd like to see supported, you can create or comment on the issue of the tracker in question [here](https://github.com/bountysource/frontend/milestones/Support%20More%20Issue%20Trackers).
+You can create bounties on any open issue within any open-source project using an issue tracker we support. Currently, Bountysource supports GitHub, Bugzilla, Google Code, Jira, Trac, LaunchPad, Pivotal, and MantisBT issue trackers. If there's a tracker not listed here that you'd like to see supported, you can create or comment on the issue of the tracker in question [here](https://github.com/bountysource/frontend/milestones/Support%20More%20Issue%20Trackers).
 
 #### What does it cost to post a bounty?
 
