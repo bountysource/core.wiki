@@ -14,7 +14,7 @@ Initiative or the Free Software Foundation are acceptable.
 
 #### How does Bountysource work?
 
-There are two main functions: Fundraisers and Bounties.
+There are two main functions: Bounties and Salt Campaigns.
 
 _How Bounties work:_
 
@@ -23,11 +23,11 @@ _How Bounties work:_
   3. Backers can accept or reject the claim.
   4. If accepted, Bountysource pays the bounty to the developer.
 
-_How Fundraisers work:_
+_How Salt campaigns work:_
 
-  1. Anyone can come to Bountysource and create a Fundraiser. Open-source fundraisers are typically used to raise money for new projects, big updates to existing projects, or to raise money for bounties.
-  2. The Fundraiser creator spreads the word about the Fundraiser to the appropriate communities.
-  3. Anyone can come to Bountysource and make pledges to a Fundraiser, helping it reach its funding goal in time.
+  1. Anyone can come to Bountysource and create or claim their project's team (GitHub Organizations are automatically created as teams on Bountysource).
+  2. Team members spreads the word about their campaign. Activity is also listed "Leaderboard style" on [https://salt.bountysource.com/](salt.bountysource.com).
+  3. Anyone can go to [https://salt.bountysource.com/](salt.bountysource.com) and pledge a monthly recurring amount, or provide a one-off contribution.
 
 
 #### I'm an admin/manager/committer on a project. What's my role in all of this?
@@ -136,38 +136,22 @@ and making code public is to foster improvement. Committers are always
 monitoring pull requests, and they likely will accept any and all code they
 feel is of quality.
 
-## Fundraisers
+#### Can I receive a refund for a bounty I posted?
 
-#### What is a Fundraiser?
+If you posted a bounty and decided you want a refund, or to reallocate the funds to another issue, you may contact us for support. Please note if that if you wish to take your refund out of the system, the withdrawal fee still applies (see
+[Pricing page](https://bountysource.com/fees)).
 
-A Fundraiser is a time-limited campaign that allows open-source developers to
-raise money from their community.
+## Salt
 
-#### Who can create a fundraiser?
+### How can I cancel or change my monthly Salt contribution?
 
-Anybody! If you haven't already, [create a team](https://www.bountysource.com/teams/new) and then you'll be able to create a fundraiser.
-
-#### What happens if the fundraising goal isn't met?
-
-Bountysource fundraisers use the "flexible funding" model. This means that
-the fundraising team receives all money pledged, regardless of whether or not
-the funding goal is met.
-
-#### What fees are there?
-
-There are no fees associated with collecting money from a fundraiser. 100% of funds raised goes into the team’s Bountysource account and can be spent on bounties fee-free. If a team member wishes to withdraw funds, there is a 10% fee. Please see our [Pricing page](https://bountysource.com/fees) for more details.
-
-#### What makes Fundraisers different from Kickstarter, Indiegogo, etc?
-
-  * We help open-source projects by connecting them with top tech companies like Adobe, Walmart Labs and Mozilla. We have an entire team dedicated to connecting developers with potential sponsors.
-  * Our platform is tailor-made for developers, and is designed to minimize overhead administration in order to allow the developer to focus entirely fulfilling milestones promised in their fundraiser. With that in mind, we offer full-service merchandise fulfillment for standard fundraising perks such as T-shirts and stickers. Please [contact us](mailto:support@bountysource.com) for more details.
-  * We're not just an arbiter of funds. Our team works side-by-side with developers to support their projects that are using the system. Users have a direct line of communication with us via [IRC (#bountysource on Freenode)](irc://irc.freenode.net/bountysource).
+Salt contributions can be managed from https://salt.bountysource.com/settings/support_levels
 
 ## Payments
 
 #### How do I receive payment?
 
-If you have funds in your Bountysource account (such as earning a Bounty or through a Fundraiser), you may [request a cash out](https://www.bountysource.com/activity/cash_outs/new). You can request your cash out payment as Check, Paypal, Bitcoin, or Ripple.
+If you have funds in your personal or team Bountysource account (such as earning a Bounty or through a team contribution), you may [request a cash out](https://www.bountysource.com/activity/cash_outs/new). You can request your cash out payment as US Bank Check, Paypal, or Bitcoin.
 
 #### What information do you collect prior to cash out?
 
@@ -175,15 +159,15 @@ As part of the cash out process we require a full name, address, and email addre
 
 #### Do I have to pay taxes on bounties I collect?
 
-If you are in the United States and payments made to you are more than $600 for the year, we are required to issue you a Form 1099 to report the payments, which will require you to complete a Form W-9. If you are not a United States citizen or resident, you may be asked to complete a W-8 before we process your cash out request. You should consult your tax advisor as to the taxability of the payments.
+If you are a United States citizen or resident and payments made to you are more than $600 for the year, we are required to issue you a Form 1099 to report the payments, which will require you to complete a Form W-9. If you are not a United States citizen or resident, you may be asked to complete a W-8 before we process your cash out request. You should consult your tax advisor as to the taxability of the payments. This is not legal advice and we are not liable for any errors in tax reporting on your part.
 
 #### I submitted a cash out request. When will I be paid?
 
-Cash out requests are processed every Friday. Any request submitted before the start of Friday (Pacific Time) will be processed.
+Cash out requests are processed manually by a volunteer-run team. Generally speaking, cash outs are run on Friday or over the weekend. We aim to process all requests submitted before the start of Friday (Pacific Time).
 
 #### I chose to be paid in a non-USD currency (e.g. Bitcoin). When will the conversion happen and what is the rate?
 
-Conversions happen in real-time the moment cash out requests are processed by the Bountysource team. Conversions are done by our payment processors, currently Coinbase for BTC and Ripple Trade for XRP.
+Conversions happen in real-time the moment cash out requests are processed by the Bountysource team. Conversions are done by our payment processors, currently Coinbase for BTC.
 
 
 Have any further questions? [Contact us!](mailto:support@bountysource.com)
