@@ -11,7 +11,7 @@ Bountysource uses Environment Variables for a lot of things. There's a suggested
 
 It's recommended that you take a good look at the entire `.env.dev` file and, if necessary, change it to suit your needs, but at the very least you should pay attention to the following variables:
 
-1. URL for Buntysource API: `BOUNTYSOURCE_API_URL`  
+1. URL for Bountysource API: `BOUNTYSOURCE_API_URL`  
 1. URL for Bountysource Website (Front-End): `BOUNTYSOURCE_WWW_URL`  
 1. URL for the Database: `DATABASE_URL`  
 1. Environment for Rails and Rake: `RAILS_ENV` and `RAKE_ENV`, respectively.  
