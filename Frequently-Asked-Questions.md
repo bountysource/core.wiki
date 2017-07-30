@@ -165,6 +165,8 @@ If you are a United States citizen or resident and payments made to you are more
 
 Cash out requests are processed manually by a volunteer-run team. Generally speaking, cash outs are run on Friday or over the weekend. We aim to process all requests submitted before the start of Friday (Pacific Time).
 
+*Note:* The timing here can vary substantially based on volunteer availability. If your request is still pending after a week or two please [send us a support request](mailto:support@bountysource.com) and poke it occasionally until somebody can get to it
+
 #### I chose to be paid in a non-USD currency (e.g. Bitcoin). When will the conversion happen and what is the rate?
 
 Conversions happen in real-time the moment cash out requests are processed by the Bountysource team. Conversions are done by our payment processors, currently Coinbase for BTC.
