@@ -77,6 +77,10 @@ All transactions are processed and stored as US Dollar. Any non-USD payment (inc
 No. Anybody can put a bounty on any issue, regardless of their relationship
 with the project.
 
+#### Do I have to be affiliated with a project in order to _claim_ a bounty on an issue?
+
+Also no, at least as far as Bountysource itself is concerned. Any quality control for whether to accept a fix is the responsibility of the maintainers for the given project. This includes whether affiliation with the project counts for having the fix accepted or not.
+
 #### Does 100% of the bounty go to the developer?
 
 The developer who solves the issue will receive the full bounty amount in their Bountysource account. These funds can be used to create more bounties, donate to teams, or pledge fundraisers. If a developer wishes to cash out their balance there will be a 10% fee.
