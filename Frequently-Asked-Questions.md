@@ -26,7 +26,7 @@ _How Bounties work:_
 _How Salt campaigns work:_
 
   1. Anyone can come to Bountysource and create or claim their project's team (GitHub Organizations are automatically created as teams on Bountysource).
-  2. Team members spreads the word about their campaign. Activity is also listed "Leaderboard style" on [salt.bountysource.com](https://salt.bountysource.com/).
+  2. Team members spread the word about their campaign. Activity is also listed "Leaderboard style" on [salt.bountysource.com](https://salt.bountysource.com/).
   3. Anyone can go to [salt.bountysource.com](https://salt.bountysource.com/) and pledge a monthly recurring amount, or provide a one-off contribution.
 
 
