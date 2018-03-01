@@ -7,7 +7,7 @@ Keep in mind this standardized setup is a work in progress, if you have any trou
 First of all you need [Docker](https://www.docker.com/what-docker) and [Docker Compose](https://docs.docker.com/compose/install/) installed.
 
 ## Environment
-Bountysource uses Environment Variables for a lot of things. There's a suggested `.env.dev` file at the root directory that is loaded by the `docker-compose.yml`.
+Bountysource uses Environment Variables for a lot of things. There's a suggested `.env.dev` file at the root directory that is loaded by the `docker-compose.yml`. Copy `.env.dev` into `.env` as the docker will read `.env` file. It is compulsory to update cloudinary `CLOUDINARY_URL` and `CLOUDINARY_BASE_URL` to setup the database.
 
 It's recommended that you take a good look at the entire `.env.dev` file and, if necessary, change it to suit your needs, but at the very least you should pay attention to the following variables:
 
@@ -53,13 +53,13 @@ As a simple overview of what is done in the background, the basic setup does the
    ``` bash  
    docker-compose build  
    ```  
-1. Then, we do the basic setup. This generates the database and the Sphinx configuration file.  
+1. Then, we do the basic setup. This generates and seed the database as well as the Sphinx configuration file.  
    ``` bash  
    docker-compose -f docker-compose.yml -f tasks.yml run setup  
    ```  
-1. **[NOT IMPLEMENTED]** Lastly we seed our data and index it using Sphinx, the Search Engine.  
+1. Lastly we will index the data using Sphinx, the Search Engine.  
    ``` bash  
-   docker-compose -f docker-compose.yml -f tasks.yml run seed  
+   docker-compose -f docker-compose.yml -f tasks.yml run reindex_sphinx  
    ```  
 
 Now the Setup is done and everything should be working.
@@ -104,7 +104,7 @@ docker-compose run bountysource rm /app/tmp/pids/server.pid
   1. `ts:index` indexes data using the files in `app/indices`, while  
   1. `ts:generate` indexes data using the Sphinx definitions on the models.  
   ``` bash  
-  docker-compose run bountysource rake ts:generate ts:index  
+  docker-compose -f docker-compose.yml -f tasks.yml run reindex_sphinx 
   ```  
 - If you need to, you can send arbitrary commands to any container (Not only the main container, but also the database and Sphinx containers) by using `docker-compose exec [container] [command]` and `docker-compose run [container] [command]`.
 
