@@ -39,17 +39,20 @@ The setup is abstracted using Docker-compose, if you're interested take a look a
 As a simple overview of what is done in the background, the basic setup does the following:
 
 1. Build the container (`build` command)  
-1. Create the database (`setup` command)  
+1. Create and seed the database (`setup` command)  
 1. Create the Sphinx configuration file (`setup` command)  
 1. Symlink it to its expected location (`setup` command)  
-1. Run the Search Daemon (`seed` command)    
-   _note: The Search Daemon can't be run before configuration file is generated and symlinked_  
-1. Seed the database (`seed` command)  
-1. Generate search indexes (`seed` command)  
+1. Run the Search Daemon (`reindex_sphinx` command)    
+   _note: The Search Daemon can't be run before configuration file is generated and symlinked_   
+1. Generate search indexes (`reindex_sphinx` command)  
 
 ## The Setup  
-
-1. First we Build container.  
+1. First we copy `.env.dev` into `.env`.
+   ``` bash  
+   cp .env.dev .env  
+   ```
+1. Second we update `CLOUDINARY_URL` and `CLOUDINARY_BASE_URL` in `.env`.
+1. Third we Build container.  
    ``` bash  
    docker-compose build  
    ```  
