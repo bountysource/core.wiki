@@ -66,7 +66,7 @@ You can create bounties on any open issue within any open-source project using a
 
 There are no fees associated with posting a bounty. For example, to post a
 $500 bounty, you will be charged $500. For more information on our fee
-structure, see our [Pricing page](https://bountysource.com/fees).
+structure, see our [Pricing page](https://www.bountysource.com/fees).
 
 #### How are Bitcoin bounties handled?
 
@@ -143,7 +143,7 @@ feel is of quality.
 #### Can I receive a refund for a bounty I posted?
 
 If you posted a bounty and decided you want a refund, or to reallocate the funds to another issue, you may contact us for support. Please note if that if you wish to take your refund out of the system, the withdrawal fee still applies (see
-[Pricing page](https://bountysource.com/fees)).
+[Pricing page](https://www.bountysource.com/fees)).
 
 ## Salt
 
