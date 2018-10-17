@@ -19,9 +19,9 @@ There are two main functions: Bounties and Salt Campaigns.
 _How Bounties work:_
 
   1. Users fund bounties on open issues or feature requests they want to see addressed.
-  2. Developers create solutions which closes the issue and claim the bounty on Bountysource.
-  3. Backers can accept or reject the claim.
-  4. If accepted, Bountysource pays the bounty to the developer.
+  2. Developers create solutions which closes the issues and claim the corresponding bounties on Bountysource.
+  3. Backers can accept or reject the claims.
+  4. If accepted, Bountysource pays the bounties to the developer.
 
 _How Salt campaigns work:_
 
@@ -89,6 +89,10 @@ The developer who solves the issue will receive the full bounty amount in their 
 
 Yes! That is ideal. A $50 bounty from one person might not be appealing, but a
 $2,000 bounty from 25 people would be!
+
+#### Can several people claim the same bounty?
+
+Yes. When there are multiple claims on a bounty, the people who funded the bounty decide which of the solutions gets the bounty.
 
 #### What happens after I post a bounty?
 
