@@ -159,7 +159,7 @@ Salt contributions can be managed from https://salt.bountysource.com/settings/su
 
 #### How do I receive payment?
 
-If you have funds in your personal or team Bountysource account (such as earning a Bounty or through a team contribution), you may [request a cash out](https://www.bountysource.com/activity/cash_outs/new). You can request your cash out payment as US Bank Check, Paypal, or Bitcoin.
+If you have funds in your personal or team Bountysource account (such as earning a Bounty or through a team contribution), you may [request a cash out](https://www.bountysource.com/activity/cash_outs/new). You can request your cash out payment as Paypal.
 
 #### What information do you collect prior to cash out?
 
