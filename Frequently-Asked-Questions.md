@@ -48,6 +48,10 @@ widely. The easiest way to make sense of it all is to focus on the code
 itself. At the end of the day, if high-quality code is being contributed to a
 project, the incentives behind the code should be irrelevant.
 
+#### How do I delete my account?
+
+If you no longer wish to keep your Bountysource account please email support@bountysource.com with the request and your username, ideally from the email associated with the account to confirm that it is yours, and the support team will be able to assist.
+
 ## Bounties
 
 #### What is a bounty?
