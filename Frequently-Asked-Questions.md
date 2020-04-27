@@ -72,10 +72,6 @@ There are no fees associated with posting a bounty. For example, to post a
 $500 bounty, you will be charged $500. For more information on our fee
 structure, see our [Pricing page](https://www.bountysource.com/fees).
 
-#### How are Bitcoin bounties handled?
-
-All transactions are processed and stored as US Dollar. Any non-USD payment (including Bitcoin) is converted in realtime to USD. Bountysource uses Coinbase for BTC payment processing and relies on their service for immediate conversion to USD. Cash out requests are converted to the chosen currency, if applicable, at the time the request is processed.
-
 #### Do I have to be affiliated with a project in order to put a bounty on an issue?
 
 No. Anybody can put a bounty on any issue, regardless of their relationship
