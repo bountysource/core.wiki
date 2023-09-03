@@ -1,0 +1,1 @@
+**_WARNING_**: The project has essentially been abandoned years ago. Please think twice before using it and see https://github.com/bountysource/core/issues/1586 for some details.
